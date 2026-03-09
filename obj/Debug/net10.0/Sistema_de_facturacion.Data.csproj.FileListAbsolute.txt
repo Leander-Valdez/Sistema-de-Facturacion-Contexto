@@ -1,0 +1,15 @@
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\bin\Debug\net10.0\Sistema_de_facturacion.Data.deps.json
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\bin\Debug\net10.0\Sistema_de_facturacion.Data.runtimeconfig.json
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\bin\Debug\net10.0\Sistema_de_facturacion.Data.dll
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\bin\Debug\net10.0\Sistema_de_facturacion.Data.pdb
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.csproj.AssemblyReference.cache
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.AssemblyInfoInputs.cache
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.AssemblyInfo.cs
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.csproj.CoreCompileInputs.cache
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.dll
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\refint\Sistema_de_facturacion.Data.dll
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.pdb
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.genruntimeconfig.cache
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\ref\Sistema_de_facturacion.Data.dll
+C:\Programacion 4\Tarea1\Sistema_de_facturacion\Sistema_de_facturacion.Data\obj\Debug\net10.0\Sistema_de_facturacion.Data.sourcelink.json
